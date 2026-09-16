@@ -100,13 +100,6 @@ A digital grievance reporting platform designed to help citizens report and trac
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=glennpinto2006-crypto&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=glennpinto2006-crypto&theme=tokyonight&hide_border=true&layout=compact" height="180"/>
-</p>
-
 ---
 
 ## 🔥 GitHub Streak
@@ -116,12 +109,6 @@ A digital grievance reporting platform designed to help citizens report and trac
 </p>
 
 ---
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=glennpinto2006-crypto&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" />
-</p>
 
 ---
 
